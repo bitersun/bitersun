@@ -4,7 +4,7 @@
 - 🌱 I'm currently an intern at ByteDance.
 - 🔭 I will become a PhD Candidate by 2026, at SIST, Peking University(PKU).
 - 📫 How to reach
-   - 📧(e-mail): sunyueyi2004@bit.edu.cn
+   - 📧(e-mail): sunyang2533@gmail.com
    - 📧(e-mail): sunyueyi@bytedance.com
 
 <!--
