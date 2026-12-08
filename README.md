@@ -1,23 +1,8 @@
-## Hi there 👋, I'm Yueyi Sun
-- ✨ I’m an undergraduate student in Grade 2022, Beijing Institute of Technology(BIT).
-- 🔭 I’m currently working on Pixel-level MLLMs and diffusion large language models(dLLMs).
-- 🌱 I'm currently an intern at ByteDance.
-- 🔭 I will become a PhD Candidate by 2026, at SIST, Peking University(PKU).
-- 📫 How to reach
-   - 📧(e-mail): sunyang2533@gmail.com
-   - 📧(e-mail): sunyueyi@bytedance.com
+### Yueyi Sun
 
-<!--
-**bitersun/bitersun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Ph.D. student at the School of Intelligence Science and Technology, Peking University, advised by [Prof. Yunhai Tong](https://msalab-pku.github.io/authors/yhtong/), and a visiting student at UC Merced with [Prof. Ming-Hsuan Yang](https://faculty.ucmerced.edu/mhyang/). Previously, I interned at ByteDance, working closely with [Dr. Xiangtai Li](https://lxtgh.github.io/) and [Haobo Yuan](https://yuanhaobo.me/).
 
-Here are some ideas to get you started:
+My research focuses on post-training (RL and on-policy distillation) for multimodal perception and reasoning, pixel-level multimodal large language models, and multimodal diffusion language models. More recently, I have also been exploring full-duplex multimodal models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Homepage](https://bitersun.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=vi9DsNIAAAAJ&hl=en) · [Hugging Face](https://huggingface.co/bitersun)  
+Email: [sunyueyi26@stu.pku.edu.cn](mailto:sunyueyi26@stu.pku.edu.cn) · [sunyang2533@gmail.com](mailto:sunyang2533@gmail.com)
